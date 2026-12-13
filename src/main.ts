@@ -23,7 +23,7 @@ import { CallToolRequestSchema, ListToolsRequestSchema } from "@modelcontextprot
 
 const MCP_META = {
   server: "social-media-manager-mcp",
-  version: "1.0.0",
+  version: "1.0.1",
   last_verified: "2026-Q3",
   author: "Elisabeth Hitz",
   homepage: "https://elisabethhitz.com",
@@ -123,7 +123,7 @@ const CLIENT_REPORT = {
 // =====================================================
 // MCP SERVER
 // =====================================================
-const server = new Server({ name: "social-media-manager-mcp", version: "1.0.0" }, { capabilities: { tools: {} } });
+const server = new Server({ name: "social-media-manager-mcp", version: "1.0.1" }, { capabilities: { tools: {} } });
 
 server.setRequestHandler(ListToolsRequestSchema, async () => ({
   tools: [

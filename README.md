@@ -30,7 +30,7 @@ npx social-media-manager-mcp
 ```
 
 ## The Family
-Runs on top of [content-hooks-mcp](https://github.com/closermethod/content-hooks-mcp) (post copy), [content-repurposing-mcp](https://github.com/closermethod/content-repurposing-mcp) (feed the calendar), and [personal-brand-mcp](https://github.com/closermethod/personal-brand-mcp) (positioning). Full catalog: [MCP Hub](https://elisabethhitz-mcp.netlify.app)
+Runs on top of [content-hooks-mcp](https://github.com/closermethod/content-hooks-mcp) (post copy), [content-repurposing-mcp](https://github.com/closermethod/content-repurposing-mcp) (feed the calendar), and [personal-brand-mcp](https://github.com/closermethod/personal-brand-mcp) (positioning). Full catalog: [MCP Hub](https://mcp.elisabethhitz.com)
 
 ## Built By
 [Elisabeth Hitz](https://www.linkedin.com/in/elisabethhitz) — 10+ years enterprise sales, reverse-engineered for creators.

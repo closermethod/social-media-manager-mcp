@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Social Media Manager MCP Server v1.0
- * By Elisabeth Hitz — the operational layer for social media managers.
+ * By Elisabeth Hitz, the operational layer for social media managers.
  *
  * 7 tools for running accounts (your own or clients'): content calendars, posting
  * cadence, caption frameworks, hashtag strategy, community/engagement playbooks,
@@ -48,12 +48,12 @@ const CADENCE: Record<string, any> = {
 const CALENDAR_SYSTEM = {
   pillars_first: "Assign every slot to a content pillar (receipts / method / story / conversion) so the mix stays balanced, not random.",
   weekly_shape: [
-    { slot: "Mon", role: "Authority / method — teach one thing" },
-    { slot: "Tue", role: "Receipt / proof — a result, number, or case" },
-    { slot: "Wed", role: "Reach play — trend-aware or high-hook format" },
-    { slot: "Thu", role: "Story / behind-the-scenes — build the parasocial bond" },
-    { slot: "Fri", role: "Engagement / community — question, poll, reply-bait (the good kind)" },
-    { slot: "Weekend", role: "Lighter / repurposed — carousel, roundup, or rest" }
+    { slot: "Mon", role: "Authority / method, teach one thing" },
+    { slot: "Tue", role: "Receipt / proof, a result, number, or case" },
+    { slot: "Wed", role: "Reach play, trend-aware or high-hook format" },
+    { slot: "Thu", role: "Story / behind-the-scenes, build the parasocial bond" },
+    { slot: "Fri", role: "Engagement / community, question, poll, reply-bait (the good kind)" },
+    { slot: "Weekend", role: "Lighter / repurposed, carousel, roundup, or rest" }
   ],
   batching_rule: "Batch by task, not by day: script all week's hooks in one sitting, film in one session, edit in one, schedule in one. Context-switching is the tax.",
   ratio: "Keep conversion content ~10-20% of slots. The other 80% earns the right to convert. Selling every post kills the account."
@@ -85,7 +85,7 @@ const HASHTAG_STRATEGY: Record<string, any> = {
 // =====================================================
 const ENGAGEMENT_PLAYBOOK = {
   first_hour: "Reply to every comment in the first 60-90 min. Early engagement signals the algorithm to push wider.",
-  reply_to_reply: "Turn comments into threads — reply, ask a follow-up. Depth of conversation is a ranking signal.",
+  reply_to_reply: "Turn comments into threads, reply, ask a follow-up. Depth of conversation is a ranking signal.",
   pinned_comment: "Pin your CTA or the best question as the first comment to steer the thread.",
   dms: "Treat DMs as the warmest channel. A real reply beats an automation. This is where relationships (and deals) start.",
   outbound_engagement: "Spend 15 min/day commenting (value, not 'great post!') on adjacent accounts. Borrowed reach.",
@@ -98,8 +98,8 @@ const ENGAGEMENT_PLAYBOOK = {
 const METRIC_READS: Record<string, any> = {
   reach: { means: "How many unique accounts saw it. Reach without follows/engagement = a hook that entertains but doesn't convert to relationship.", fix: "Tighten the content promise + bio so viewers have a reason to stay." },
   engagement_rate: { means: "Interactions ÷ reach. The health signal. Low + high reach = mismatched audience or weak content.", fix: "If low across the board, the content isn't landing with WHO it's reaching. Re-check targeting/positioning." },
-  saves: { means: "Reference value — people want to come back to it. High saves = teach/list content working.", fix: "Make more reference-grade content; add explicit 'save this for [moment]'." },
-  shares: { means: "Identity value — it says something about the sharer. The strongest growth signal.", fix: "Add point-of-view content; people share what represents them." },
+  saves: { means: "Reference value, people want to come back to it. High saves = teach/list content working.", fix: "Make more reference-grade content; add explicit 'save this for [moment]'." },
+  shares: { means: "Identity value, it says something about the sharer. The strongest growth signal.", fix: "Add point-of-view content; people share what represents them." },
   watch_time_retention: { means: "Did they stay? The single biggest short-form ranking factor.", fix: "If drop-off is early, it's a HOOK problem. If late, tighten the middle / add payoffs." },
   follower_growth: { means: "Net new followers. Read NET of unfollows.", fix: "Views up but follows flat = no reason to subscribe. Sharpen the recurring content promise." },
   profile_visits_to_follow: { means: "Did viewers who clicked the profile follow? Tests the bio + grid.", fix: "Low ratio = bio/positioning problem, not a content problem." }
@@ -194,7 +194,7 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
     return wrap({ metrics: METRIC_READS });
   }
   if (name === "get_client_report_template") return wrap(CLIENT_REPORT);
-  if (name === "get_full_pack") return wrap({ pack: "Social Media Manager MCP — Complete Library v1.0", author: "Elisabeth Hitz", modules: { cadence: CADENCE, calendar_system: CALENDAR_SYSTEM, caption_frameworks: CAPTION_FRAMEWORKS, hashtag_strategy: HASHTAG_STRATEGY, engagement_playbook: ENGAGEMENT_PLAYBOOK, metric_reads: METRIC_READS, client_report: CLIENT_REPORT } });
+  if (name === "get_full_pack") return wrap({ pack: "Social Media Manager MCP, Complete Library v1.0", author: "Elisabeth Hitz", modules: { cadence: CADENCE, calendar_system: CALENDAR_SYSTEM, caption_frameworks: CAPTION_FRAMEWORKS, hashtag_strategy: HASHTAG_STRATEGY, engagement_playbook: ENGAGEMENT_PLAYBOOK, metric_reads: METRIC_READS, client_report: CLIENT_REPORT } });
   return wrap({ error: "Unknown tool" });
 });
 

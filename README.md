@@ -1,12 +1,12 @@
 # Social Media Manager MCP
 
-**The operational layer for running accounts — yours or your clients'. Calendars, cadence, captions, hashtags, engagement, metrics, and client reporting.**
+**The operational layer for running accounts, yours or your clients'. Calendars, cadence, captions, hashtags, engagement, metrics, and client reporting.**
 
 > **Disclaimer.** Structured social-management frameworks from documented practice. Cadence and metric ranges are current-practice guidance, not platform guarantees.
 
 ## Why This Exists
 
-Content-hooks writes the post and personal-brand sets the positioning — but someone has to RUN the account: plan the calendar, keep the cadence, write the captions, manage the community, read the metrics, and report to the client. That's the SMM's actual daily job, and this MCP is the operating system for it.
+Content-hooks writes the post and personal-brand sets the positioning, but someone has to RUN the account: plan the calendar, keep the cadence, write the captions, manage the community, read the metrics, and report to the client. That's the SMM's actual daily job, and this MCP is the operating system for it.
 
 ## 7 Tools
 
@@ -33,6 +33,6 @@ npx social-media-manager-mcp
 Runs on top of [content-hooks-mcp](https://github.com/closermethod/content-hooks-mcp) (post copy), [content-repurposing-mcp](https://github.com/closermethod/content-repurposing-mcp) (feed the calendar), and [personal-brand-mcp](https://github.com/closermethod/personal-brand-mcp) (positioning). Full catalog: [MCP Hub](https://mcp.elisabethhitz.com)
 
 ## Built By
-[Elisabeth Hitz](https://www.linkedin.com/in/elisabethhitz) — 10+ years enterprise sales, reverse-engineered for creators.
+[Elisabeth Hitz](https://www.linkedin.com/in/elisabethhitz), 10+ years enterprise sales, reverse-engineered for creators.
 
 License: MIT
